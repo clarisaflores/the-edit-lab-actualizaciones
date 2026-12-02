@@ -1,9 +1,8 @@
 {
- "version": "1.29.2",
+ "version": "1.29.3",
  "notas": [
-  "Ya puedes escribir tus notas sin que la página se mueva mientras escribes.",
-  "Carruseles: el video del carrusel conserva el movimiento de cada slide y el texto para publicar sale con más intención."
+  "Carruseles: diseño nuevo tipo Notas con tus videos."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.2.tgz",
- "sha256": "9cbac46045587b4d6019967d464e1143ba6647e38641581cd138e4c648b84f4e"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.3.tgz",
+ "sha256": "a0144ceed1e7552821af998573789f8a8aeca5194400c73d05a1c5cff920a952"
 }
