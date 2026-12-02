@@ -1,8 +1,9 @@
 {
- "version": "1.29.4",
+ "version": "1.29.5",
  "notas": [
-  "Carruseles: animaciones nuevas en tus slides."
+  "Carruseles: más animaciones para tus slides.",
+  "Las actualizaciones llegan más rápido."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.4.tgz",
- "sha256": "894ba065b31069510d7a770be6b388f8ae8742547b1a5f00436fcd144e16e8a3"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.5.tgz",
+ "sha256": "fcb7bfcde6678b074740693bf5ca611815bd28a23031e3ff5e88ab43168b9af4"
 }
