@@ -1,8 +1,8 @@
 {
- "version": "1.29.3",
+ "version": "1.29.4",
  "notas": [
-  "Carruseles: diseño nuevo tipo Notas con tus videos."
+  "Carruseles: animaciones nuevas en tus slides."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.3.tgz",
- "sha256": "a0144ceed1e7552821af998573789f8a8aeca5194400c73d05a1c5cff920a952"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.4.tgz",
+ "sha256": "894ba065b31069510d7a770be6b388f8ae8742547b1a5f00436fcd144e16e8a3"
 }
