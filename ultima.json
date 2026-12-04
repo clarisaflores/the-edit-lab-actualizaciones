@@ -1,9 +1,8 @@
 {
- "version": "1.29.8",
+ "version": "1.29.9",
  "notas": [
-  "Tu página estrena letras: títulos más grandes y limpios, textos más ligeros.",
-  "Las palabras resaltadas en tus videos ya no tapan otras líneas."
+  "El buscador del catálogo de efectos ahora es más compacto."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.8.tgz",
- "sha256": "c2bfa1df5a81d99a8bf5ed0dbf06fa740516eddf949ab1d2e0327ce6ac1b58f1"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.9.tgz",
+ "sha256": "e5ca48d0f09960869857bac93ed7dc166820f47ce19180baed27226ef4a43b9a"
 }
