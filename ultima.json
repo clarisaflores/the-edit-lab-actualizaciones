@@ -1,9 +1,8 @@
 {
- "version": "1.29.5",
+ "version": "1.29.6",
  "notas": [
-  "Carruseles: más animaciones para tus slides.",
-  "Las actualizaciones llegan más rápido."
+  "Tus títulos en video pueden llevar el espaciado e interlineado de tu marca."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.5.tgz",
- "sha256": "fcb7bfcde6678b074740693bf5ca611815bd28a23031e3ff5e88ab43168b9af4"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.6.tgz",
+ "sha256": "27db7a3225ac52de8271d4fe96dc8701e2dd98cd335b9e36fbe1ad06cae6aea8"
 }
