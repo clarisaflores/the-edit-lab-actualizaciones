@@ -1,8 +1,9 @@
 {
- "version": "1.29.9",
+ "version": "1.30.0",
  "notas": [
-  "El buscador del catálogo de efectos ahora es más compacto."
+  "Las palabras resaltadas en tu página se marcan solo en la mitad de abajo.",
+  "Las versiones nuevas te llegan en minutos."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.9.tgz",
- "sha256": "e5ca48d0f09960869857bac93ed7dc166820f47ce19180baed27226ef4a43b9a"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.0.tgz",
+ "sha256": "1ab429e787a0bb69054744824bee20068ed889bf4cd6d88bb770a0d8e45fb7da"
 }
