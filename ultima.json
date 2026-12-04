@@ -1,8 +1,9 @@
 {
- "version": "1.29.7",
+ "version": "1.29.8",
  "notas": [
-  "Lo que se queda en espera arranca solo, sin tener que tocar nada."
+  "Tu página estrena letras: títulos más grandes y limpios, textos más ligeros.",
+  "Las palabras resaltadas en tus videos ya no tapan otras líneas."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.7.tgz",
- "sha256": "4b51a2aac85ad741a6765366b601ecdba18b7ad0c6b436758639e61a8967faf2"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.29.8.tgz",
+ "sha256": "c2bfa1df5a81d99a8bf5ed0dbf06fa740516eddf949ab1d2e0327ce6ac1b58f1"
 }
