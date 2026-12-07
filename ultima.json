@@ -1,9 +1,10 @@
 {
- "version": "1.30.0",
+ "version": "1.30.2",
  "notas": [
-  "Las palabras resaltadas en tu página se marcan solo en la mitad de abajo.",
-  "Las versiones nuevas te llegan en minutos."
+  "Tu editor ahora hace todo lo que pides: si algo no viene en el lab, lo crea para ti.",
+  "Tu editor puede leer páginas y buscar en internet cuando le das un link o una referencia.",
+  "Multiplica usa el modelo más completo para tus piezas."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.0.tgz",
- "sha256": "1ab429e787a0bb69054744824bee20068ed889bf4cd6d88bb770a0d8e45fb7da"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.2.tgz",
+ "sha256": "0d0326b10d1b0f0cead953175bbfdf6b3acbf08ce217db40013c22409d5899e2"
 }
