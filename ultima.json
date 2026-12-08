@@ -1,6 +1,8 @@
 {
  "version": "1.30.6",
- "notas": [],
+ "notas": [
+  "Los videos con efectos creados para ti se exportan completos a la primera."
+ ],
  "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.6.tgz",
- "sha256": "d5fc4834e7a44e2ee3e19168adc593f1acd28fa5209d0af647f92c2053896fd8"
+ "sha256": "b2114642b371db32eeb4204f2e5da65fb538ee291216f4a23b410c0b4f285107"
 }
