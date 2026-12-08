@@ -1,8 +1,10 @@
 {
- "version": "1.30.4",
+ "version": "1.30.5",
  "notas": [
-  "Tus 3 aperturas siguen al pie de la letra lo que pides y tu referencia, y ahora son tres ideas de verdad distintas."
+  "Cuando pides otra ronda de ajustes, tu video ya no se marca como atorado ni se repite solo.",
+  "Un video nunca se entrega más corto que tu voz: si falta un pedazo, se vuelve a hacer antes de guardarlo.",
+  "Un sonido suave te avisa cuando tu editor te necesita: elegir hook, apertura, storyboard o cuando un carrusel está listo. Lo apagas con la bocinita de arriba."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.4.tgz",
- "sha256": "ed9030b734087a65b897e9b24adffab2c03e07766bb8471bfbf4fe42d0de9b32"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.5.tgz",
+ "sha256": "c0d33212bc4a40feda36bda7b84d7ad740ddf16e1174da71937d59117d1f8e2a"
 }
