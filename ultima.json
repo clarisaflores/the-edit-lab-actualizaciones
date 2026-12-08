@@ -1,10 +1,6 @@
 {
- "version": "1.30.5",
- "notas": [
-  "Cuando pides otra ronda de ajustes, tu video ya no se marca como atorado ni se repite solo.",
-  "Un video nunca se entrega más corto que tu voz: si falta un pedazo, se vuelve a hacer antes de guardarlo.",
-  "Un sonido suave te avisa cuando tu editor te necesita: elegir hook, apertura, storyboard o cuando un carrusel está listo. Lo apagas con la bocinita de arriba."
- ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.5.tgz",
- "sha256": "c0d33212bc4a40feda36bda7b84d7ad740ddf16e1174da71937d59117d1f8e2a"
+ "version": "1.30.6",
+ "notas": [],
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.6.tgz",
+ "sha256": "d5fc4834e7a44e2ee3e19168adc593f1acd28fa5209d0af647f92c2053896fd8"
 }
