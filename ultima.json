@@ -1,8 +1,8 @@
 {
- "version": "1.30.7",
+ "version": "1.30.8",
  "notas": [
-  "Los emojis dentro de tus efectos (stickers, planner) ya no detienen la edición."
+  "Tu video ya no se congela a los 15 segundos: antes de guardarlo se revisa que la imagen dure lo mismo que tu voz."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.7.tgz",
- "sha256": "77f6f05422b370aa2798bfe4e28e5f3a9aa7ab688a3c62ccf1e8b43e99444c9d"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.8.tgz",
+ "sha256": "9d0e04c0940c4871b5c4a1e0a8fb1c452c533471c035b1443a90c286cb4d0962"
 }
