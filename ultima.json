@@ -1,8 +1,8 @@
 {
- "version": "1.30.3",
+ "version": "1.30.4",
  "notas": [
-  "El editor de video ya suena siempre al reproducir después de cortar, y los subtítulos siguen tu voz."
+  "Tus 3 aperturas siguen al pie de la letra lo que pides y tu referencia, y ahora son tres ideas de verdad distintas."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.3.tgz",
- "sha256": "32f04755ce8245236a50fcc60e69687db39a54b718e616e78a5a92f3d9ee5a53"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.4.tgz",
+ "sha256": "ed9030b734087a65b897e9b24adffab2c03e07766bb8471bfbf4fe42d0de9b32"
 }
