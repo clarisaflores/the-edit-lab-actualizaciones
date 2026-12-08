@@ -1,8 +1,8 @@
 {
- "version": "1.30.6",
+ "version": "1.30.7",
  "notas": [
-  "Los videos con efectos creados para ti se exportan completos a la primera."
+  "Los emojis dentro de tus efectos (stickers, planner) ya no detienen la edición."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.6.tgz",
- "sha256": "b2114642b371db32eeb4204f2e5da65fb538ee291216f4a23b410c0b4f285107"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.7.tgz",
+ "sha256": "77f6f05422b370aa2798bfe4e28e5f3a9aa7ab688a3c62ccf1e8b43e99444c9d"
 }
