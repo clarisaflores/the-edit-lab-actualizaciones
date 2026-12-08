@@ -1,10 +1,8 @@
 {
- "version": "1.30.2",
+ "version": "1.30.3",
  "notas": [
-  "Tu editor ahora hace todo lo que pides: si algo no viene en el lab, lo crea para ti.",
-  "Tu editor puede leer páginas y buscar en internet cuando le das un link o una referencia.",
-  "Multiplica usa el modelo más completo para tus piezas."
+  "El editor de video ya suena siempre al reproducir después de cortar, y los subtítulos siguen tu voz."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.2.tgz",
- "sha256": "0d0326b10d1b0f0cead953175bbfdf6b3acbf08ce217db40013c22409d5899e2"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.3.tgz",
+ "sha256": "32f04755ce8245236a50fcc60e69687db39a54b718e616e78a5a92f3d9ee5a53"
 }
