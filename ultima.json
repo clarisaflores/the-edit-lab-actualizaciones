@@ -1,23 +1,9 @@
 {
- "version": "1.30.17",
+ "version": "1.30.18",
  "notas": [
-  "Tu licencia queda registrada en línea: es personal, para hasta 2 computadoras y con tu correo de compra. Es para siempre: aunque no tengas internet, tu lab sigue funcionando.",
-  "Nuevo correo de ayuda: hello@theclariedit.com.",
-  "Licencias activas: la primera vez tu página te pide tu correo y tu clave (empieza con EDLAB-). En el menú ves a nombre de quién está tu licencia.",
-  "Nueva opción «mi video ya está cortado»: si pones en tu carpeta un clip que ya cortaste, Claude no quita nada (ni pausas ni silencios), se salta los cortes y va directo a la edición (subtítulos, títulos, efectos y sonido).",
-  "Ajustes finos más completo sin ser tedioso: lo principal a la vista y «más detalles» opcionales en cada grupo (ya vienen llenos), con grupos nuevos de gráficos e imágenes, tu personalidad y cómo trabajas. En cada pregunta puedes elegir varias o escribirlo a tu manera.",
-  "La línea de pasos del estudio de marca ya termina en el último paso, y los recuadros del estudio, del Brand Kit y del Editing System se acomodan sin huecos.",
-  "«Mis instrucciones» ahora trae las reglas de The Edit Lab: la base de calidad para que todos los videos se vean bien (tu voz, los primeros segundos, que se lea, tu cara, ritmo, sincronía, coherencia y entrega). También muestra qué manda cuando algo choca. Tus instrucciones y tus reglas se agregan encima.",
-  "Tu Brand Kit y tu Editing System siempre salen de lo que creas en el lab: ya no se usan documentos de estilo subidos antes.",
-  "Cuando tu marca está aprobada se ve en cereza con estrellitas, ya no en verde.",
-  "El estudio de marca ahora tiene 4 pasos: se quitó «pruébalo», y lo que pedía (estilo y tamaño de títulos, tamaño de subtítulos, mayúsculas) está en «ajustes finos». También se quitaron los celulares de ejemplo del Editing System.",
-  "Se quitó por ahora la opción de inglés.",
-  "El catálogo de efectos tiene etiqueta «beta» mientras lo seguimos probando.",
-  "En «Carruseles» ahora ves un adelanto de la extensión que viene muy pronto.",
-  "«Mis Brand Assets» ya no tiene stickers decorativos flotando arriba: se ve más limpio.",
-  "Tus videos de referencia se revisan a fondo cada vez que editas y en tu estudio de marca: cortes y ritmo, transiciones, zooms, movimientos de cámara, textos y cómo entran, efectos, b-roll y sonidos (nunca colores ni letras). Lo que escribes que te gusta y los momentos que anotas se revisan primero, cuadro a cuadro; si no escribes nada, se revisa todo.",
-  "En «Editar video» la referencia aparece justo después de elegir el tipo de video, antes de tus notas, y tiene un espacio para escribir qué te gusta de ella."
+  "Ahora puedes elegir si tu video es vertical (Reels, TikTok y Shorts) u horizontal (YouTube).",
+  "Hicimos mejoras y corregimos errores."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.17.tgz",
- "sha256": "8af5450c280095f17f0a031144e7bd36068bfb790a7e64ea4ddcfd9b28acc8f3"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.18.tgz",
+ "sha256": "0cfbbd3601c94db302cf8f0bbdcda7f0157f05ebfeee80d75bbf04cff315c5eb"
 }
