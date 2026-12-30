@@ -1,9 +1,9 @@
 {
- "version": "1.30.18",
+ "version": "1.30.20",
  "notas": [
   "Ahora puedes elegir si tu video es vertical (Reels, TikTok y Shorts) u horizontal (YouTube).",
   "Hicimos mejoras y corregimos errores."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.18.tgz",
- "sha256": "0cfbbd3601c94db302cf8f0bbdcda7f0157f05ebfeee80d75bbf04cff315c5eb"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.20.tgz",
+ "sha256": "1ff4712ba3f91bbab212c1ac0575f4eb162f0b282a6be94b786f228411d03a65"
 }
