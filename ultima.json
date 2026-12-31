@@ -1,9 +1,8 @@
 {
- "version": "1.30.21",
+ "version": "1.30.22",
  "notas": [
-  "Ahora activas tu lab solo con el correo con el que compraste, sin clave.",
   "Hicimos mejoras y corregimos errores."
  ],
- "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.21.tgz",
- "sha256": "c1921e1d6e7480f4f5f47b46d1d32e773fbfa1b248a079c0227c2ffb5af3acad"
+ "archivo": "https://raw.githubusercontent.com/clarisaflores/the-edit-lab-actualizaciones/main/paquetes/actualizacion-1.30.22.tgz",
+ "sha256": "45728c3f16663ab5095e5457f77912d0acdadd556ba073d392b556a6e699486d"
 }
